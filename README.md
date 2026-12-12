@@ -7,6 +7,26 @@ A small project that uses NVIDIA NIM models through two entry points:
 | `apps.py` | Streamlit app that answers questions about PDF documents (RAG with LangChain + FAISS) |
 | `app.py` | Command-line script that streams a chat completion from NVIDIA NIM |
 
+![python](https://img.shields.io/badge/python-3776AB?style=flat-square&logo=python&logoColor=white)
+![nvidia](https://img.shields.io/badge/nvidia--nim-76B900?style=flat-square&logo=nvidia&logoColor=white)
+![nemotron](https://img.shields.io/badge/nemotron-76B900?style=flat-square)
+![langchain](https://img.shields.io/badge/langchain-1C3C3C?style=flat-square)
+![rag](https://img.shields.io/badge/rag-0969DA?style=flat-square)
+![faiss](https://img.shields.io/badge/faiss-0969DA?style=flat-square)
+![streamlit](https://img.shields.io/badge/streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![generative-ai](https://img.shields.io/badge/generative--ai-0969DA?style=flat-square)
+
+## Tech stack
+
+- **Python**: core language
+- **NVIDIA NIM / Nemotron**: chat and embedding models
+- **LangChain**: retrieval and prompt chains
+- **FAISS**: vector similarity search
+- **Streamlit**: web UI
+- **PyPDF**: PDF text extraction
+- **OpenAI SDK**: OpenAI-compatible client for the CLI script
+- **python-dotenv**: loads the API key from `.env`
+
 ## How it works
 
 1. PDFs from `./docs` (and optional uploads) are loaded and split into chunks.
